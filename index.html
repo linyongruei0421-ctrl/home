@@ -19,10 +19,10 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      padding: 2rem 1rem;
+      padding: 2.5rem 1rem;
     }
     .container {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
     header {
@@ -30,23 +30,23 @@
       margin-bottom: 3rem;
     }
     header h1 {
-      font-size: 2rem;
+      font-size: 2.1rem;
       margin-bottom: 0.5rem;
       letter-spacing: 1px;
     }
     header p {
       color: var(--muted);
-      font-size: 1rem;
+      font-size: 1.05rem;
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.75rem;
     }
     .card {
       background: var(--card);
       border-radius: 16px;
-      padding: 1.75rem;
+      padding: 1.85rem;
       border: 1px solid rgba(255,255,255,0.08);
       display: flex;
       flex-direction: column;
@@ -55,16 +55,16 @@
     }
     .card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.35);
     }
     .badge {
       display: inline-block;
       background: rgba(56, 189, 248, 0.15);
       color: var(--accent);
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       padding: 0.25rem 0.75rem;
       border-radius: 999px;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.85rem;
       font-weight: 600;
     }
     .card h2 {
@@ -84,7 +84,7 @@
     .btn {
       flex: 1;
       text-align: center;
-      padding: 0.65rem 1rem;
+      padding: 0.7rem 1rem;
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
@@ -114,7 +114,7 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(0,0,0,0.75);
+      background: rgba(0,0,0,0.78);
       align-items: center;
       justify-content: center;
       z-index: 50;
@@ -126,30 +126,36 @@
       padding: 2rem;
       border-radius: 16px;
       text-align: center;
-      max-width: 340px;
+      max-width: 350px;
       width: 100%;
+      border: 1px solid rgba(255,255,255,0.1);
     }
-    .modal-box h3 { margin-bottom: 0.5rem; }
+    .modal-box h3 { margin-bottom: 0.4rem; font-size: 1.2rem; }
     .modal-box img {
       background: #fff;
       padding: 12px;
       border-radius: 12px;
       margin: 1rem auto;
       display: block;
-      width: 220px;
-      height: 220px;
+      width: 230px;
+      height: 230px;
     }
     .url-text {
+      font-size: 0.82rem;
+      color: var(--accent);
+      word-break: break-all;
+      margin-bottom: 0.5rem;
+    }
+    .hint-text {
       font-size: 0.8rem;
       color: var(--muted);
-      word-break: break-all;
-      margin-bottom: 1rem;
+      margin-bottom: 1.25rem;
     }
     footer {
       text-align: center;
       margin-top: 3.5rem;
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 0.88rem;
     }
   </style>
 </head>
@@ -161,30 +167,29 @@
     </header>
 
     <main class="grid">
-      <!-- 作品 1 -->
+      <!-- 作品 1：3D 校景地圖 -->
       <article class="card">
         <div>
-          <span class="badge">3D 校園導覽</span>
+          <span class="badge">3D 校園導覽 (v3.9.8)</span>
           <h2>臺中市立大甲高工 3D 校景地圖</h2>
-          <p>收錄全校 39 處實景地標、樓層配置速查、無障礙與步行／開車路線模擬，歡慶創校 89 週年。</p>
+          <p>歡慶創校 89 週年！收錄全校 39 處實景地標、各樓層配置速查、無障礙與步行／開車路線模擬，支援即時天氣與多視角環繞導覽。</p>
         </div>
         <div class="actions">
-          <!-- 請將下方 href 替換為你的 3D 地圖實際網址 -->
-          <a id="link-map" href="https://github.io" target="_blank" class="btn btn-primary">開啟 3D 地圖</a>
-          <button class="btn btn-outline" onclick="showQR('大甲高工 3D 校景地圖', document.getElementById('link-map').href)">顯示 QR Code</button>
+          <a href="https://linyongruei0421-ctrl.github.io/tcvs-3d-map/" target="_blank" class="btn btn-primary">開啟 3D 地圖</a>
+          <button class="btn btn-outline" onclick="showQR('大甲高工 3D 校景地圖', 'https://linyongruei0421-ctrl.github.io/tcvs-3d-map/')">顯示 QR Code</button>
         </div>
       </article>
 
-      <!-- 作品 2 -->
+      <!-- 作品 2：聲波突擊 2.0 -->
       <article class="card">
         <div>
-          <span class="badge">聲控互動遊戲</span>
-          <h2>聲波突擊 2.0</h2>
-          <p>結合即時麥克風音量與音高感測的 HTML5 互動小遊戲，支援瀏覽器直接授權遊玩。</p>
+          <span class="badge">聲控節拍賽博空戰</span>
+          <h2>聲波突擊 2.0：頻率超載</h2>
+          <p>結合高／中／低音高（Pitch）武器變形、128 BPM 節拍踩點散射、語音指令（護盾／超載／震波）與鍵鼠戰術連攜的互動射擊遊戲。</p>
         </div>
         <div class="actions">
-          <a id="link-game" href="https://github.io" target="_blank" class="btn btn-primary">開始遊玩</a>
-          <button class="btn btn-outline" onclick="showQR('聲波突擊 2.0', document.getElementById('link-game').href)">顯示 QR Code</button>
+          <a href="https://linyongruei0421-ctrl.github.io/sonic-surge/" target="_blank" class="btn btn-primary">開始遊玩</a>
+          <button class="btn btn-outline" onclick="showQR('聲波突擊 2.0', 'https://linyongruei0421-ctrl.github.io/sonic-surge/')">顯示 QR Code</button>
         </div>
       </article>
     </main>
@@ -194,12 +199,13 @@
     </footer>
   </div>
 
-  <!-- QR Code 視窗 -->
+  <!-- QR Code 彈出視窗 -->
   <div id="qrModal" class="modal" onclick="if(event.target===this) closeQR()">
     <div class="modal-box">
       <h3 id="qrTitle">作品 QR Code</h3>
       <img id="qrImage" src="" alt="QR Code" />
       <div id="qrUrl" class="url-text"></div>
+      <div class="hint-text">電腦請對圖片按右鍵「另存圖片」；手機請長按儲存</div>
       <button class="btn btn-primary" style="width:100%;" onclick="closeQR()">關閉</button>
     </div>
   </div>
@@ -207,8 +213,7 @@
   <script>
     function showQR(title, url) {
       document.getElementById('qrTitle').textContent = title;
-      document.getElementById('qrUrl').textContent = decodeURI(url);
-      // 透過免費 QR Server API 即時生成高解析度 QR Code（支援右鍵另存圖片）
+      document.getElementById('qrUrl').textContent = url;
       document.getElementById('qrImage').src =
         'https://qrserver.com' + encodeURIComponent(url);
       document.getElementById('qrModal').classList.add('active');
